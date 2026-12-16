@@ -1,0 +1,4 @@
+# DevOps Task Board
+# The application itself uses only the Python standard library.
+# Dependencies below are needed to run the tests.
+pytest==7.4.4
